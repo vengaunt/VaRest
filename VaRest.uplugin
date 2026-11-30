@@ -1,4 +1,5 @@
-"FileVersion": 3,
+{
+    "FileVersion": 3,
     "Version": 34,
     "VersionName": "1.2",
     "FriendlyName": "VaRest",
@@ -9,7 +10,7 @@
     "DocsURL": "https://github.com/vengaunt/VaRest/wiki",
     "FabURL": "com.epicgames.launcher://ue/Fab/product/b69fa88e-9ad7-462b-b0be-105997ddd9c8",
     "SupportURL": "",
-    "EngineVersion": "5.8.0",
+    "EngineVersion": "5.9.0",
     "CanContainContent": false,
     "Installed": true,
     "Modules": [

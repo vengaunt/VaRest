@@ -36,19 +36,19 @@ Usage examples and installation notes are on the [docs page](https://github.com/
 
 ## Engine support
 
-`develop` targets **Unreal Engine 5.8**.
+`develop` targets **Unreal Engine 5.9**.
 
 Older engine lines stay on their own branches:
 
 | Branch | Unreal Engine |
 | --- | --- |
-| `develop` | 5.8 |
+| `develop` | 5.9 |
 | `origin/5.5` | 5.5 |
 | `5.4` | 5.4 |
 | `5.0` | 5.0 |
 | `4.27` through `4.19` | the version in the branch name |
 
-5.6 and 5.7 were added on the way to the current 5.8 update. Copy the matching branch into your project's `Plugins` folder and enable **VaRest**.
+5.6, 5.7, and 5.8 were added on the way to the current 5.9 update. Copy the matching branch into your project's `Plugins` folder and enable **VaRest**.
 
 The plugin modules are allowed on Win64, Linux, Mac, Oculus, iOS, and Android. Although so, any build would theoritically work as long as the device running the build has an internet connection.
 
