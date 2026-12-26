@@ -24,6 +24,15 @@ VaRest is a plugin that makes HTTP and JSON server communication straightforward
 
 Vladimir Alyamkin created the original VaRest and now develops [VaRest 2.x](https://github.com/ufna/VaRest), which requires C++ integration and is not a drop-in upgrade for existing Blueprint nodes and events. With his permission, [Vengaunt](https://www.ziyabahceci.dev) maintains the original VaRest 1.x Blueprint API in this fork and publishes it on [Fab](https://www.fab.com/listings/5b751595-fe3e-4e85-b217-9b5496ab6d3f).
 
+## 🎉 Community recognition
+
+We're delighted to share two milestones for VaRest 1.x:
+
+- **Recognition from the original creator:** [Vladimir Alyamkin publicly thanked Ziya Bahçeci (Vengaunt)](https://github.com/ufna/VaRest/blob/v2.2.0/README.md#readme) for keeping the original Blueprint API available and directs VaRest 1.x users to this maintained fork.
+- **Featured by Foro3D:** [Foro3D's December 2026 coverage](https://foro3d.com/2026/diciembre/que-ha-sido-de-varest-en-el-2026.html) highlights the continuation of VaRest with Vladimir's permission and the request-cancellation improvements during world teardown.
+
+A big thank-you to Vladimir and the Unreal Engine community for helping keep VaRest 1.x alive. It's exciting to see the original Blueprint API continue to serve developers!
+
 ## Features
 
 - HTTP and HTTPS requests, with verbs `GET`, `POST`, `PUT`, `DELETE`, and custom verbs
